@@ -11,7 +11,7 @@ setup(name='repackage',
                     "Used either by modules moved into to a subdirectory "
                     "or to prepare the import of a non-registered package "
                     "(in any relative path)."),
-      url='https://www.settlenext.com',
+      url='https://github.com/fralau/repackage',
       author='Laurent Franceschetti',
       author_email='developer@settlenext.com',
       keywords ="package relative path module import library",
